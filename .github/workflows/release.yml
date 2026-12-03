@@ -2,7 +2,8 @@ name: release
 
 on:
   push:
-    tags: ['*']
+    # Fork releases have four components, upstream tags only three.
+    tags: ['*.*.*.*']
 
 permissions:
   contents: read
@@ -31,7 +32,7 @@ jobs:
     needs: [build]
     environment:
       name: pypi
-      url: https://pypi.org/p/aiortc
+      url: https://pypi.org/p/aiortc_radical
     permissions:
       id-token: write
     steps:

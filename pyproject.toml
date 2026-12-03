@@ -3,13 +3,16 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "aiortc"
-description = "An implementation of WebRTC and ORTC"
-readme = "README.rst"
+name = "aiortc_radical"
+description = "A fork of aiortc, an implementation of WebRTC and ORTC, with changes not merged upstream"
+readme = "README.md"
 requires-python = ">=3.11"
 license = "BSD-3-Clause"
 authors = [
     { name = "Jeremy Lainé", email = "jeremy.laine@m4x.org" },
+]
+maintainers = [
+    { name = "Kim Minjong" },
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
@@ -36,8 +39,8 @@ dependencies = [
 dynamic = ["version"]
 
 [project.urls]
-homepage = "https://github.com/aiortc/aiortc"
-changelog = "https://aiortc.readthedocs.io/en/stable/changelog.html"
+homepage = "https://github.com/caffeinism/aiortc_radical"
+upstream = "https://github.com/aiortc/aiortc"
 documentation = "https://aiortc.readthedocs.io/"
 
 [tool.coverage.report]
